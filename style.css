@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  background: #87ceeb;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+#game-container {
+  margin: 0 auto;
+  width: 800px;
+  height: 400px;
+}
+
+#score {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 5px;
+}
